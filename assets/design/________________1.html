@@ -1,0 +1,702 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ماتریس آیزنهاور — نظم‌یار</title>
+  <script>
+    try {
+      if (localStorage.getItem('nezamyar_theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="37a4f8ee37dece7a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#C1BEFF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#4B00A7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#661CD2',
+        'light-on-tertiary-container': '#D1B9FF',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2D',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF2',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FB',
+        'light-on-surface': '#111C2D',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#C7C4D7',
+        'light-inverse-surface': '#263143',
+        'light-inverse-on-surface': '#ECF1FF',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-navy': '#4958A9',
+        'light-on-navy': '#FFFFFF',
+        'light-navy-container': '#DEE0FF',
+        'light-on-navy-container': '#00105A',
+        'light-purple': '#7331DF',
+        'light-on-purple': '#FFFFFF',
+        'light-purple-container': '#EBDDFF',
+        'light-on-purple-container': '#250059',
+        'light-turquoise': '#006A61',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#73F8E7',
+        'light-on-turquoise-container': '#00201D',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#85F8C4',
+        'light-on-success-container': '#002114',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#C1BEFF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#D3BBFF',
+        'dark-on-tertiary': '#3F008D',
+        'dark-tertiary-container': '#661CD2',
+        'dark-on-tertiary-container': '#D1B9FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081425',
+        'dark-on-background': '#D8E3FB',
+        'dark-surface': '#081425',
+        'dark-surface-dim': '#081425',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1F',
+        'dark-surface-container-low': '#111C2D',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3548',
+        'dark-on-surface': '#D8E3FB',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#D8E3FB',
+        'dark-inverse-on-surface': '#263143',
+        'dark-inverse-primary': '#5148D7',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-navy': '#BAC3FF',
+        'dark-on-navy': '#162778',
+        'dark-navy-container': '#303F90',
+        'dark-on-navy-container': '#DEE0FF',
+        'dark-purple': '#D3BBFF',
+        'dark-on-purple': '#3F008D',
+        'dark-purple-container': '#5B00C5',
+        'dark-on-purple-container': '#EBDDFF',
+        'dark-turquoise': '#52DBCB',
+        'dark-on-turquoise': '#003732',
+        'dark-turquoise-container': '#005049',
+        'dark-on-turquoise-container': '#73F8E7',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-success': '#68DBA9',
+        'dark-on-success': '#003825',
+        'dark-success-container': '#005137',
+        'dark-on-success-container': '#85F8C4',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .sidebar-collapsed .nav-label, .sidebar-collapsed .brand-text, .sidebar-collapsed .profile-text, .sidebar-collapsed .theme-label { display: none; }
+    .sidebar-collapsed { width: 80px !important; }
+    .sidebar-collapsed .sidebar-top-row { justify-content: center; flex-direction: column; gap: 10px; }
+    .sidebar-collapsed nav a, .sidebar-collapsed #sidebarThemeBtn { justify-content: center; padding-left: 0; padding-right: 0; }
+    .sidebar-collapsed .profile-footer { justify-content: center; }
+    @keyframes taskEnter { from { opacity: 0; transform: translateY(8px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .task-enter { animation: taskEnter 240ms cubic-bezier(0.2, 0, 0, 1) both; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-200">
+
+  <div class="min-h-screen flex bg-light-surface dark:bg-dark-surface">
+    <!-- Collapsible Sidebar -->
+    <aside id="appSidebar" class="hidden lg:flex flex-col justify-between w-[264px] shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-l border-light-outline-variant/60 dark:border-dark-outline-variant/60 p-gutter-md transition-[width,background-color] duration-surface-enter ease-surface-enter">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="sidebar-top-row flex items-center justify-between gap-gutter-sm px-2 py-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container flex items-center justify-center shrink-0 shadow-sm">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="8" height="8" rx="2" fill="#FFFFFF"></rect>
+                <rect x="13" y="3" width="8" height="8" rx="2" fill="#52DBCB"></rect>
+                <rect x="3" y="13" width="8" height="8" rx="2" fill="#D3BBFF"></rect>
+                <rect x="13" y="13" width="8" height="8" rx="2" fill="#FFFFFF" fill-opacity="0.45"></rect>
+              </svg>
+            </div>
+            <div class="brand-text flex flex-col">
+              <span class="font-headline text-title-lg leading-tight text-light-on-surface dark:text-dark-on-surface">نظم‌یار</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">برنامه‌ریز هوشمند</span>
+            </div>
+          </a>
+          <button id="collapseSidebarBtn" type="button" aria-label="جمع کردن منو" class="w-8 h-8 rounded-md flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors">
+            <span class="material-symbols-outlined text-[20px]">menu_open</span>
+          </button>
+        </div>
+
+        <nav aria-label="منوی اصلی" class="flex flex-col gap-1.5">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[21px]">dashboard</span>
+            <span class="nav-label">داشبورد</span>
+          </a>
+          <a href="../eisenhower-matrix/EisenhowerMatrix.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-sm">
+            <span class="material-symbols-outlined text-[21px]" style="font-variation-settings: &#39;FILL&#39; 1;">grid_view</span>
+            <span class="nav-label">ماتریس آیزنهاور</span>
+          </a>
+          <a href="../daily-planner/DailyPlanner.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[21px]">view_timeline</span>
+            <span class="nav-label">برنامه روزانه</span>
+          </a>
+          <a href="../calendar/PersianCalendar.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[21px]">calendar_month</span>
+            <span class="nav-label">تقویم</span>
+          </a>
+          <a href="../ai-assistant/AriaAssistant.html" class="flex items-center justify-between gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-purple-container/45 dark:hover:bg-dark-purple-container/35 hover:text-light-purple dark:hover:text-dark-purple font-label text-label-lg transition-colors">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[21px] text-light-purple dark:text-dark-purple">auto_awesome</span>
+              <span class="nav-label">دستیار هوشمند آریا</span>
+            </span>
+          </a>
+          <a href="../habits/HabitsTracker.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[21px]">check_circle</span>
+            <span class="nav-label">عادت‌ها</span>
+          </a>
+          <a href="../reports/ReportsAnalytics.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[21px]">bar_chart</span>
+            <span class="nav-label">گزارش‌ها</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[21px]">settings</span>
+            <span class="nav-label">تنظیمات</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <button id="sidebarThemeBtn" type="button" aria-label="تغییر حالت تاریک و روشن" class="flex items-center justify-between gap-gutter-sm px-3 py-2.5 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high border border-light-outline-variant/50 dark:border-dark-outline-variant/50 font-label text-label-md transition-colors active:scale-[0.98]">
+          <span class="flex items-center gap-gutter-sm">
+            <span id="sidebarThemeIcon" class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary">dark_mode</span>
+            <span id="sidebarThemeText" class="theme-label">حالت تاریک</span>
+          </span>
+        </button>
+        <div class="profile-footer pt-gutter-md border-t border-light-outline-variant/50 dark:border-dark-outline-variant/50 flex items-center gap-gutter-sm px-2">
+          <div class="w-10 h-10 rounded-full bg-light-navy-container dark:bg-dark-navy-container text-light-on-navy-container dark:text-dark-on-navy-container flex items-center justify-center font-headline text-title-md shrink-0">س‌ا</div>
+          <div class="profile-text flex flex-col min-w-0">
+            <span id="sidebarProfileName" class="font-label text-label-lg truncate text-light-on-surface dark:text-dark-on-surface">سارا احمدی</span>
+            <span id="sidebarProfileRole" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate">مدیر محصول</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 px-gutter-md lg:px-gutter-xl py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <button id="mobileMenuBtn" type="button" aria-label="باز کردن منو" class="lg:hidden w-10 h-10 rounded-md flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+          <div>
+            <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">ماتریس آیزنهاور</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">اولویت‌بندی هوشمند کارها بر اساس اهمیت و فوریت</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="themeToggleBtn" type="button" aria-label="تغییر تم" class="w-10 h-10 rounded-md border border-light-outline-variant/60 dark:border-dark-outline-variant/60 flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors">
+            <span id="themeIcon" class="material-symbols-outlined text-[20px]">dark_mode</span>
+          </button>
+          <button id="openTaskModalBtn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-sm hover:opacity-90 active:scale-[0.98] transition-all">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_task</span>
+            <span class="hidden sm:inline">افزودن کار جدید</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md lg:p-gutter-xl max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Search & Filter Bar -->
+        <section class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-gutter-md bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-sm p-gutter-md rounded-lg border border-light-outline-variant/60 dark:border-dark-outline-variant/50 shadow-sm">
+          <div class="relative flex-1 max-w-md">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+            <input id="matrixSearch" type="search" placeholder="جستجو در عنوان یا دسته‌بندی کارها..." class="w-full pr-10 pl-3.5 py-2 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 dark:placeholder:text-dark-on-surface-variant/70 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:border-light-primary dark:focus:border-dark-primary">
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-filter="all" class="filter-chip px-3.5 py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md transition-all active:scale-[0.97]">همه</button>
+            <button type="button" data-filter="pending" class="filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-all active:scale-[0.97]">در انتظار</button>
+            <button type="button" data-filter="completed" class="filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-all active:scale-[0.97]">تکمیل‌شده</button>
+          </div>
+        </section>
+
+        <!-- 4-Quadrant Matrix -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <!-- Quadrant 1: Urgent & Important -->
+          <div data-quadrant="q1" class="quadrant-drop p-gutter-lg rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-sm border border-light-error/35 dark:border-dark-error/35 shadow-sm flex flex-col gap-gutter-md min-h-[320px] transition-colors">
+            <header class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-3 h-3 rounded-full bg-light-error dark:bg-dark-error"></span>
+                <div>
+                  <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">مهم و فوری: همین الان انجام بده.</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">بحرانی و دارای مهلت نزدیک</p>
+                </div>
+              </div>
+              <span id="count-q1" class="px-2.5 py-0.5 rounded-full bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container font-label text-label-sm tabular-nums">۰</span>
+            </header>
+            <div id="list-q1" class="flex-1 flex flex-col gap-gutter-sm"></div>
+          </div>
+
+          <!-- Quadrant 2: Important & Not Urgent -->
+          <div data-quadrant="q2" class="quadrant-drop p-gutter-lg rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-sm border border-light-purple/35 dark:border-dark-purple/35 shadow-sm flex flex-col gap-gutter-md min-h-[320px] transition-colors">
+            <header class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-3 h-3 rounded-full bg-light-purple dark:bg-dark-purple"></span>
+                <div>
+                  <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">مهم و غیرفوری: برنامه‌ریزی کن.</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">اهداف راهبردی و رشد بلندمدت</p>
+                </div>
+              </div>
+              <span id="count-q2" class="px-2.5 py-0.5 rounded-full bg-light-purple-container dark:bg-dark-purple-container text-light-on-purple-container dark:text-dark-on-purple-container font-label text-label-sm tabular-nums">۰</span>
+            </header>
+            <div id="list-q2" class="flex-1 flex flex-col gap-gutter-sm"></div>
+          </div>
+
+          <!-- Quadrant 3: Not Important & Urgent -->
+          <div data-quadrant="q3" class="quadrant-drop p-gutter-lg rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-sm border border-light-warning/35 dark:border-dark-warning/35 shadow-sm flex flex-col gap-gutter-md min-h-[320px] transition-colors">
+            <header class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-3 h-3 rounded-full bg-light-warning dark:bg-dark-warning"></span>
+                <div>
+                  <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">غیرمهم و فوری: واگذار کن.</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">کارهای زمان‌گیر قابل تفویض</p>
+                </div>
+              </div>
+              <span id="count-q3" class="px-2.5 py-0.5 rounded-full bg-light-warning-container dark:bg-dark-warning-container text-light-on-warning-container dark:text-dark-on-warning-container font-label text-label-sm tabular-nums">۰</span>
+            </header>
+            <div id="list-q3" class="flex-1 flex flex-col gap-gutter-sm"></div>
+          </div>
+
+          <!-- Quadrant 4: Not Important & Not Urgent -->
+          <div data-quadrant="q4" class="quadrant-drop p-gutter-lg rounded-lg bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 backdrop-blur-sm border border-light-turquoise/35 dark:border-dark-turquoise/35 shadow-sm flex flex-col gap-gutter-md min-h-[320px] transition-colors">
+            <header class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-3 h-3 rounded-full bg-light-turquoise dark:bg-dark-turquoise"></span>
+                <div>
+                  <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">غیرمهم و غیرفوری: حذف کن.</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">موارد کم‌اثر یا وقت‌گیر</p>
+                </div>
+              </div>
+              <span id="count-q4" class="px-2.5 py-0.5 rounded-full bg-light-turquoise-container dark:bg-dark-turquoise-container text-light-on-turquoise-container dark:text-dark-on-turquoise-container font-label text-label-sm tabular-nums">۰</span>
+            </header>
+            <div id="list-q4" class="flex-1 flex flex-col gap-gutter-sm"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Nav Drawer -->
+  <dialog id="mobileNavDialog" class="m-0 mr-0 ml-auto min-h-screen w-72 bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-l border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg backdrop:bg-light-scrim/50">
+    <div class="flex items-center justify-between mb-gutter-lg">
+      <span class="font-headline text-title-lg">نظم‌یار</span>
+      <button id="closeMobileNavBtn" type="button" aria-label="بستن منو" class="w-9 h-9 rounded-md flex items-center justify-center hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined">close</span></button>
+    </div>
+    <nav class="flex flex-col gap-1.5">
+      <a href="../dashboard/Dashboard.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[20px]">dashboard</span>داشبورد</a>
+      <a href="../eisenhower-matrix/EisenhowerMatrix.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">grid_view</span>ماتریس آیزنهاور</a>
+      <a href="../daily-planner/DailyPlanner.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[20px]">view_timeline</span>برنامه روزانه</a>
+      <a href="../calendar/PersianCalendar.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[20px]">calendar_month</span>تقویم</a>
+      <a href="../ai-assistant/AriaAssistant.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md font-label text-label-lg hover:bg-light-purple-container/40 dark:hover:bg-dark-purple-container/30"><span class="material-symbols-outlined text-[20px] text-light-purple dark:text-dark-purple">auto_awesome</span>دستیار هوشمند آریا</a>
+      <a href="../habits/HabitsTracker.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[20px]">check_circle</span>عادت‌ها</a>
+      <a href="../reports/ReportsAnalytics.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[20px]">bar_chart</span>گزارش‌ها</a>
+      <a href="../settings/Settings.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[20px]">settings</span>تنظیمات</a>
+    </nav>
+    <div class="mt-6 pt-4 border-t border-light-outline-variant/50 dark:border-dark-outline-variant/50">
+      <button type="button" onclick="toggleTheme()" class="w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-md bg-light-surface-container dark:bg-dark-surface-container font-label text-label-md">
+        <span class="material-symbols-outlined text-[19px]">contrast</span>
+        <span>تغییر حالت تاریک و روشن</span>
+      </button>
+    </div>
+  </dialog>
+
+  <!-- Add/Edit Task Modal -->
+  <dialog id="taskModal" class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant shadow-xl p-0 backdrop:bg-light-scrim/50">
+    <form id="taskForm" method="dialog" class="flex flex-col">
+      <header class="flex items-start justify-between p-gutter-lg border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+        <div>
+          <h2 id="modalTitle" class="font-headline text-title-lg">افزودن کار جدید</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">مشخصات و جایگاه کار در ماتریس را انتخاب کنید.</p>
+        </div>
+        <button id="closeTaskModalBtn" type="button" class="w-9 h-9 rounded-md flex items-center justify-center hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined">close</span></button>
+      </header>
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <input type="hidden" id="editTaskId">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md">عنوان کار</span>
+          <input id="taskTitleInput" type="text" required placeholder="عنوان کار..." class="px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+        </label>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md">اهمیت</span>
+            <select id="taskImportance" class="px-3 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+              <option value="important">مهم</option>
+              <option value="not-important">غیرمهم</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md">فوریت</span>
+            <select id="taskUrgency" class="px-3 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+              <option value="urgent">فوری</option>
+              <option value="not-urgent">غیرفوری</option>
+            </select>
+          </label>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md">مهلت (تاریخ شمسی)</span>
+            <input id="taskDeadlineInput" type="text" value="۱۱ دی ۱۴۰۵" class="px-3 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md">دسته‌بندی</span>
+            <select id="taskCategoryInput" class="px-3 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+              <option value="کاری">کاری</option>
+              <option value="مدیریت">مدیریت</option>
+              <option value="محصول">محصول</option>
+              <option value="شخصی">شخصی</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-gutter-sm p-gutter-lg border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface-container-low/50 dark:bg-dark-surface-container/50 rounded-b-xl">
+        <button id="cancelTaskModalBtn" type="button" class="px-gutter-lg py-2 rounded-md border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high">انصراف</button>
+        <button type="submit" class="px-gutter-lg py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90 active:scale-[0.98] transition-all">ذخیره کار</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script>
+    const sidebar = document.getElementById('appSidebar');
+    try { if (localStorage.getItem('nezamyar_sidebar_collapsed') === 'true') sidebar.classList.add('sidebar-collapsed'); } catch (e) {}
+    document.getElementById('collapseSidebarBtn')?.addEventListener('click', () => {
+      sidebar.classList.toggle('sidebar-collapsed');
+      try { localStorage.setItem('nezamyar_sidebar_collapsed', sidebar.classList.contains('sidebar-collapsed')); } catch (e) {}
+    });
+
+    const mobileNavDialog = document.getElementById('mobileNavDialog');
+    document.getElementById('mobileMenuBtn')?.addEventListener('click', () => mobileNavDialog.showModal());
+    document.getElementById('closeMobileNavBtn')?.addEventListener('click', () => mobileNavDialog.close());
+
+    function syncThemeUI() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const headerIcon = document.getElementById('themeIcon');
+      const sideIcon = document.getElementById('sidebarThemeIcon');
+      const sideText = document.getElementById('sidebarThemeText');
+      if (headerIcon) headerIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      if (sideIcon) sideIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      if (sideText) sideText.textContent = isDark ? 'حالت روشن' : 'حالت تاریک';
+    }
+    window.toggleTheme = () => {
+      document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('nezamyar_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+      syncThemeUI();
+    };
+    document.getElementById('themeToggleBtn')?.addEventListener('click', toggleTheme);
+    document.getElementById('sidebarThemeBtn')?.addEventListener('click', toggleTheme);
+    syncThemeUI();
+
+    try {
+      const prof = JSON.parse(localStorage.getItem('nezamyar_profile') || 'null');
+      if (prof) {
+        document.getElementById('sidebarProfileName').textContent = prof.name || 'سارا احمدی';
+        document.getElementById('sidebarProfileRole').textContent = prof.role || 'مدیر محصول';
+      }
+    } catch (e) {}
+
+    function loadTasks() {
+      try { return JSON.parse(localStorage.getItem('nezamyar_tasks') || '[]'); } catch (e) { return []; }
+    }
+    function saveTasks(list) {
+      try { localStorage.setItem('nezamyar_tasks', JSON.stringify(list)); } catch (e) {}
+    }
+
+    let tasks = loadTasks();
+    let currentFilter = 'all';
+    let searchQuery = '';
+
+    const emptyConfigs = {
+      q1: { icon: 'bolt', color: 'bg-light-error-container/60 dark:bg-dark-error-container/40 text-light-error dark:text-dark-error', text: 'هیچ کار فوری و مهمی ثبت نشده است.' },
+      q2: { icon: 'event_note', color: 'bg-light-purple-container/60 dark:bg-dark-purple-container/40 text-light-purple dark:text-dark-purple', text: 'هنوز هدف یا برنامه‌ای اینجا نیست.' },
+      q3: { icon: 'forward_to_inbox', color: 'bg-light-warning-container/60 dark:bg-dark-warning-container/40 text-light-warning dark:text-dark-warning', text: 'موردی برای واگذاری ثبت نشده است.' },
+      q4: { icon: 'spa', color: 'bg-light-turquoise-container/60 dark:bg-dark-turquoise-container/40 text-light-turquoise dark:text-dark-turquoise', text: 'این بخش کاملاً خالی و تمیز است.' }
+    };
+
+    function toPersian(n) { return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]); }
+
+    window.openModalForQuadrant = (q) => {
+      document.getElementById('modalTitle').textContent = 'افزودن کار جدید';
+      document.getElementById('editTaskId').value = '';
+      document.getElementById('taskForm').reset();
+      document.getElementById('taskImportance').value = (q === 'q1' || q === 'q2') ? 'important' : 'not-important';
+      document.getElementById('taskUrgency').value = (q === 'q1' || q === 'q3') ? 'urgent' : 'not-urgent';
+      taskModal.showModal();
+    };
+
+    function renderMatrix() {
+      ['q1', 'q2', 'q3', 'q4'].forEach(q => {
+        const container = document.getElementById(`list-${q}`);
+        const allInQ = tasks.filter(t => t.quadrant === q);
+        const filtered = allInQ.filter(t => {
+          if (currentFilter === 'completed' && !t.completed) return false;
+          if (currentFilter === 'pending' && t.completed) return false;
+          if (searchQuery && !t.title.includes(searchQuery) && !(t.category || '').includes(searchQuery)) return false;
+          return true;
+        });
+        document.getElementById(`count-${q}`).textContent = toPersian(filtered.length);
+        container.innerHTML = '';
+
+        if (!filtered.length) {
+          const cfg = emptyConfigs[q];
+          container.innerHTML = `
+            <div class="flex-1 flex flex-col items-center justify-center text-center py-8 px-4 rounded-md border border-dashed border-light-outline-variant/60 dark:border-dark-outline-variant/50 bg-light-surface-container-low/40 dark:bg-dark-surface-container/30 gap-3">
+              <div class="w-12 h-12 rounded-xl ${cfg.color} flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]">${cfg.icon}</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">${searchQuery || currentFilter !== 'all' ? 'نتیجه‌ای با این فیلتر یافت نشد.' : cfg.text}</p>
+              <button type="button" onclick="openModalForQuadrant('${q}')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant/60 dark:border-dark-outline-variant/60 text-light-primary dark:text-dark-primary font-label text-label-md shadow-sm hover:opacity-90 active:scale-[0.97] transition-all">
+                <span class="material-symbols-outlined text-[18px]">add</span>
+                <span>افزودن اولین کار</span>
+              </button>
+            </div>
+          `;
+          return;
+        }
+
+        filtered.forEach(t => {
+          const card = document.createElement('article');
+          card.draggable = true;
+          card.dataset.id = t.id;
+          card.className = `task-enter p-gutter-md rounded-md bg-light-surface-container-low/90 dark:bg-dark-surface-container/90 backdrop-blur-sm border ${t.completed ? 'border-light-success/40 dark:border-dark-success/40 opacity-85' : 'border-light-outline-variant/50 dark:border-dark-outline-variant/50'} hover:shadow-md transition-all flex flex-col gap-2 cursor-grab`;
+          card.innerHTML = `
+            <div class="flex items-start justify-between gap-2">
+              <label class="flex items-center gap-2.5 cursor-pointer flex-1">
+                <input type="checkbox" ${t.completed ? 'checked' : ''} onchange="toggleTask(${t.id})" class="rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high border-light-outline-variant dark:border-dark-outline-variant text-light-secondary dark:text-dark-secondary focus:ring-light-secondary transition-transform active:scale-90">
+                <span class="font-title text-title-md transition-all ${t.completed ? 'line-through text-light-on-surface-variant dark:text-dark-on-surface-variant' : 'text-light-on-surface dark:text-dark-on-surface'}">${t.title}</span>
+              </label>
+              <span class="px-2 py-0.5 rounded-full bg-light-navy-container dark:bg-dark-navy-container text-light-on-navy-container dark:text-dark-on-navy-container font-label text-label-sm shrink-0">${t.priority || 'متوسط'}</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/30 dark:border-dark-outline-variant/30 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <div class="flex items-center gap-3 font-body text-body-sm">
+                <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px]">schedule</span>${t.deadline || 'امروز'}</span>
+                <span>• ${t.category || 'کاری'}</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <select aria-label="انتقال به ربع دیگر" onchange="moveTask(${t.id}, this.value)" class="text-label-sm py-0.5 px-1.5 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+                  <option value="q1" ${t.quadrant==='q1'?'selected':''}>مهم و فوری</option>
+                  <option value="q2" ${t.quadrant==='q2'?'selected':''}>برنامه‌ریزی</option>
+                  <option value="q3" ${t.quadrant==='q3'?'selected':''}>واگذاری</option>
+                  <option value="q4" ${t.quadrant==='q4'?'selected':''}>حذف</option>
+                </select>
+                <button type="button" onclick="editTask(${t.id})" aria-label="ویرایش" class="p-1 rounded-sm hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors"><span class="material-symbols-outlined text-[17px]">edit</span></button>
+                <button type="button" onclick="deleteTask(${t.id})" aria-label="حذف" class="p-1 rounded-sm text-light-error dark:text-dark-error hover:bg-light-error-container/40 dark:hover:bg-dark-error-container/30 transition-colors"><span class="material-symbols-outlined text-[17px]">delete</span></button>
+              </div>
+            </div>
+          `;
+          card.addEventListener('dragstart', e => e.dataTransfer.setData('text/plain', t.id));
+          container.appendChild(card);
+        });
+      });
+    }
+
+    window.toggleTask = (id) => {
+      const t = tasks.find(x => x.id === id);
+      if (t) {
+        t.completed = !t.completed;
+        saveTasks(tasks);
+      }
+      renderMatrix();
+    };
+    window.moveTask = (id, q) => {
+      const t = tasks.find(x => x.id === id);
+      if (t) {
+        t.quadrant = q;
+        saveTasks(tasks);
+      }
+      renderMatrix();
+    };
+    window.deleteTask = (id) => {
+      tasks = tasks.filter(x => x.id !== id);
+      saveTasks(tasks);
+      renderMatrix();
+    };
+
+    const taskModal = document.getElementById('taskModal');
+    window.editTask = (id) => {
+      const t = tasks.find(x => x.id === id);
+      if (!t) return;
+      document.getElementById('modalTitle').textContent = 'ویرایش کار';
+      document.getElementById('editTaskId').value = t.id;
+      document.getElementById('taskTitleInput').value = t.title;
+      document.getElementById('taskDeadlineInput').value = t.deadline || '۱۱ دی ۱۴۰۵';
+      document.getElementById('taskCategoryInput').value = t.category || 'کاری';
+      document.getElementById('taskImportance').value = (t.quadrant === 'q1' || t.quadrant === 'q2') ? 'important' : 'not-important';
+      document.getElementById('taskUrgency').value = (t.quadrant === 'q1' || t.quadrant === 'q3') ? 'urgent' : 'not-urgent';
+      taskModal.showModal();
+    };
+
+    document.querySelectorAll('.quadrant-drop').forEach(el => {
+      el.addEventListener('dragover', e => e.preventDefault());
+      el.addEventListener('drop', e => {
+        e.preventDefault();
+        const id = Number(e.dataTransfer.getData('text/plain'));
+        moveTask(id, el.dataset.quadrant);
+      });
+    });
+
+    document.getElementById('matrixSearch').addEventListener('input', e => { searchQuery = e.target.value.trim(); renderMatrix(); });
+    document.querySelectorAll('.filter-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-chip').forEach(b => {
+          b.className = 'filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-all active:scale-[0.97]';
+        });
+        btn.className = 'filter-chip px-3.5 py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md transition-all active:scale-[0.97]';
+        renderMatrix();
+      });
+    });
+
+    document.getElementById('openTaskModalBtn').addEventListener('click', () => openModalForQuadrant('q1'));
+    document.getElementById('closeTaskModalBtn').addEventListener('click', () => taskModal.close());
+    document.getElementById('cancelTaskModalBtn').addEventListener('click', () => taskModal.close());
+    document.getElementById('taskForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const editId = document.getElementById('editTaskId').value;
+      const title = document.getElementById('taskTitleInput').value.trim();
+      if (!title) return;
+      const imp = document.getElementById('taskImportance').value === 'important';
+      const urg = document.getElementById('taskUrgency').value === 'urgent';
+      const q = imp && urg ? 'q1' : imp && !urg ? 'q2' : !imp && urg ? 'q3' : 'q4';
+      const deadline = document.getElementById('taskDeadlineInput').value.trim() || '۱۱ دی ۱۴۰۵';
+      const category = document.getElementById('taskCategoryInput').value;
+      if (editId) {
+        const t = tasks.find(x => x.id === Number(editId));
+        if (t) Object.assign(t, { title, quadrant: q, deadline, category, priority: imp ? 'بالا' : 'متوسط' });
+      } else {
+        tasks.unshift({
+          id: Date.now(),
+          title,
+          deadline,
+          day: 11,
+          time: '۱۴:۰۰',
+          timeBlock: urg ? 'morning' : 'afternoon',
+          priority: imp ? 'بالا' : 'متوسط',
+          category,
+          quadrant: q,
+          completed: false,
+          createdAt: Date.now()
+        });
+      }
+      saveTasks(tasks);
+      taskModal.close();
+      renderMatrix();
+    });
+
+    renderMatrix();
+  </script>
+
+
+</body></html>

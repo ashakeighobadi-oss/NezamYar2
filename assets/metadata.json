@@ -1,0 +1,6 @@
+{
+  "name": "نظم‌یار — برنامه‌ریز هوشمند",
+  "description": "برنامه‌ریز هوشمند فارسی با ماتریس آیزنهاور، برنامه روزانه، تقویم شمسی، ردیاب عادت‌ها، گزارش‌ها و دستیار هوشمند آریا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

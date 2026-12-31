@@ -1,0 +1,408 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنجره ایجاد کار جدید — نظم‌یار</title>
+  <script>
+    try { if (localStorage.getItem('nezamyar_theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+  </script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="37a4f8ee37dece7a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#C1BEFF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#4B00A7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#661CD2',
+        'light-on-tertiary-container': '#D1B9FF',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2D',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF2',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FB',
+        'light-on-surface': '#111C2D',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#C7C4D7',
+        'light-inverse-surface': '#263143',
+        'light-inverse-on-surface': '#ECF1FF',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-navy': '#4958A9',
+        'light-on-navy': '#FFFFFF',
+        'light-navy-container': '#DEE0FF',
+        'light-on-navy-container': '#00105A',
+        'light-purple': '#7331DF',
+        'light-on-purple': '#FFFFFF',
+        'light-purple-container': '#EBDDFF',
+        'light-on-purple-container': '#250059',
+        'light-turquoise': '#006A61',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#73F8E7',
+        'light-on-turquoise-container': '#00201D',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#85F8C4',
+        'light-on-success-container': '#002114',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#C1BEFF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#D3BBFF',
+        'dark-on-tertiary': '#3F008D',
+        'dark-tertiary-container': '#661CD2',
+        'dark-on-tertiary-container': '#D1B9FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081425',
+        'dark-on-background': '#D8E3FB',
+        'dark-surface': '#081425',
+        'dark-surface-dim': '#081425',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1F',
+        'dark-surface-container-low': '#111C2D',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3548',
+        'dark-on-surface': '#D8E3FB',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#D8E3FB',
+        'dark-inverse-on-surface': '#263143',
+        'dark-inverse-primary': '#5148D7',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-navy': '#BAC3FF',
+        'dark-on-navy': '#162778',
+        'dark-navy-container': '#303F90',
+        'dark-on-navy-container': '#DEE0FF',
+        'dark-purple': '#D3BBFF',
+        'dark-on-purple': '#3F008D',
+        'dark-purple-container': '#5B00C5',
+        'dark-on-purple-container': '#EBDDFF',
+        'dark-turquoise': '#52DBCB',
+        'dark-on-turquoise': '#003732',
+        'dark-turquoise-container': '#005049',
+        'dark-on-turquoise-container': '#73F8E7',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-success': '#68DBA9',
+        'dark-on-success': '#003825',
+        'dark-success-container': '#005137',
+        'dark-on-success-container': '#85F8C4',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-dim/70 dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-200">
+
+  <div class="min-h-screen flex items-center justify-center p-gutter-md lg:p-gutter-xl">
+    <!-- Modal Window Container -->
+    <section aria-labelledby="modal-heading" class="w-full max-w-2xl rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant shadow-2xl overflow-hidden flex flex-col">
+      <header class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface-container-low/50 dark:bg-dark-surface-container/40">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]">add_task</span>
+          </div>
+          <div>
+            <h1 id="modal-heading" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">ایجاد کار جدید</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">اطلاعات کار را ثبت کنید تا در ماتریس آیزنهاور و تقویم قرار گیرد.</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="themeToggleBtn" type="button" aria-label="تغییر تم" class="w-9 h-9 rounded-md border border-light-outline-variant/60 dark:border-dark-outline-variant/60 flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors">
+            <span id="themeIcon" class="material-symbols-outlined text-[19px]">dark_mode</span>
+          </button>
+          <a href="../eisenhower-matrix/EisenhowerMatrix.html" aria-label="بستن و بازگشت به ماتریس" class="w-9 h-9 rounded-md flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </a>
+        </div>
+      </header>
+
+      <form id="createTaskForm" class="p-gutter-lg flex flex-col gap-gutter-md">
+        <!-- Title -->
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">عنوان کار</span>
+          <input id="titleField" type="text" required placeholder="مثلاً: تهیه گزارش هفتگی فروش" class="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:border-light-primary dark:focus:border-dark-primary">
+        </label>
+
+        <!-- Description -->
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">توضیحات</span>
+          <textarea id="descField" rows="3" placeholder="جزئیات، چک‌لیست یا لینک‌های مرتبط با این کار..." class="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:border-light-primary dark:focus:border-dark-primary"></textarea>
+        </label>
+
+        <!-- Importance & Urgency Selection -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">میزان اهمیت</span>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" id="impHigh" onclick="setImportance(true)" class="py-2.5 px-3 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md transition-colors">مهم</button>
+              <button type="button" id="impLow" onclick="setImportance(false)" class="py-2.5 px-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-colors">غیرمهم</button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">میزان فوریت</span>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" id="urgHigh" onclick="setUrgency(true)" class="py-2.5 px-3 rounded-md bg-light-error dark:bg-dark-error text-light-on-error dark:text-dark-on-error font-label text-label-md transition-colors">فوری</button>
+              <button type="button" id="urgLow" onclick="setUrgency(false)" class="py-2.5 px-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-colors">غیرفوری</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Quadrant Preview -->
+        <div id="quadrantPreview" class="px-3.5 py-2.5 rounded-md bg-light-error-container/60 dark:bg-dark-error-container/40 text-light-on-error-container dark:text-dark-on-error-container flex items-center gap-2 font-label text-label-md">
+          <span class="material-symbols-outlined text-[18px]">bolt</span>
+          <span>جایگاه در ماتریس: مهم و فوری — همین الان انجام بده.</span>
+        </div>
+
+        <!-- Persian Date Picker & Time Selection -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">انتخابگر تاریخ شمسی</span>
+            <div class="grid grid-cols-3 gap-2">
+              <select id="jalaliDay" aria-label="روز" class="px-2.5 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                <option value="11" selected>۱۱</option>
+                <option value="12">۱۲</option>
+                <option value="13">۱۳</option>
+                <option value="14">۱۴</option>
+                <option value="15">۱۵</option>
+              </select>
+              <select id="jalaliMonth" aria-label="ماه" class="px-2.5 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                <option value="دی" selected>دی</option>
+                <option value="بهمن">بهمن</option>
+                <option value="اسفند">اسفند</option>
+              </select>
+              <select id="jalaliYear" aria-label="سال" class="px-2.5 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                <option value="۱۴۰۵" selected>۱۴۰۵</option>
+                <option value="۱۴۰۶">۱۴۰۶</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">انتخاب ساعت</span>
+            <input id="timeField" type="time" value="15:30" class="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md tabular-nums">
+          </label>
+        </div>
+
+        <!-- Category -->
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">دسته‌بندی</span>
+          <div class="flex flex-wrap gap-2" id="categoryGroup">
+            <button type="button" onclick="selectCat(this)" class="cat-btn active-cat px-3.5 py-1.5 rounded-full bg-light-turquoise dark:bg-dark-turquoise text-light-on-turquoise dark:text-dark-on-turquoise font-label text-label-md">پروژه نظم‌یار</button>
+            <button type="button" onclick="selectCat(this)" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">کاری</button>
+            <button type="button" onclick="selectCat(this)" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">شخصی</button>
+            <button type="button" onclick="selectCat(this)" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">یادگیری</button>
+            <button type="button" onclick="selectCat(this)" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">سلامت</button>
+          </div>
+        </div>
+
+        <div id="saveFeedback" hidden class="p-3 rounded-md bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-md flex items-center justify-between">
+          <span>کار جدید با موفقیت ذخیره شد!</span>
+          <a href="../eisenhower-matrix/EisenhowerMatrix.html" class="underline">مشاهده در ماتریس</a>
+        </div>
+
+        <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+          <a href="../dashboard/Dashboard.html" class="px-gutter-lg py-2.5 rounded-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high active:scale-[0.98] transition-all">انصراف</a>
+          <button type="submit" class="px-gutter-xl py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-sm hover:opacity-95 active:scale-[0.98] transition-all">ذخیره کار</button>
+        </footer>
+      </form>
+    </section>
+  </div>
+
+  <script>
+    const TASKS_KEY = 'nezamyar_tasks';
+    function toFa(n) { return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]); }
+
+    const themeBtn = document.getElementById('themeToggleBtn');
+    const themeIcon = document.getElementById('themeIcon');
+    function syncThemeIcon() { themeIcon.textContent = document.documentElement.classList.contains('dark') ? 'light_mode' : 'dark_mode'; }
+    syncThemeIcon();
+    themeBtn?.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('nezamyar_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+      syncThemeIcon();
+    });
+
+    let isImportant = true;
+    let isUrgent = true;
+    let selectedCategory = 'پروژه نظم‌یار';
+
+    function updatePreview() {
+      const box = document.getElementById('quadrantPreview');
+      if (isImportant && isUrgent) {
+        box.className = 'px-3.5 py-2.5 rounded-md bg-light-error-container/60 dark:bg-dark-error-container/40 text-light-on-error-container dark:text-dark-on-error-container flex items-center gap-2 font-label text-label-md';
+        box.innerHTML = '<span class="material-symbols-outlined text-[18px]">bolt</span><span>جایگاه در ماتریس: مهم و فوری — همین الان انجام بده.</span>';
+      } else if (isImportant && !isUrgent) {
+        box.className = 'px-3.5 py-2.5 rounded-md bg-light-purple-container/60 dark:bg-dark-purple-container/40 text-light-on-purple-container dark:text-dark-on-purple-container flex items-center gap-2 font-label text-label-md';
+        box.innerHTML = '<span class="material-symbols-outlined text-[18px]">event</span><span>جایگاه در ماتریس: مهم و غیرفوری — برنامه‌ریزی کن.</span>';
+      } else if (!isImportant && isUrgent) {
+        box.className = 'px-3.5 py-2.5 rounded-md bg-light-warning-container/60 dark:bg-dark-warning-container/40 text-light-on-warning-container dark:text-dark-on-warning-container flex items-center gap-2 font-label text-label-md';
+        box.innerHTML = '<span class="material-symbols-outlined text-[18px]">forward_to_inbox</span><span>جایگاه در ماتریس: غیرمهم و فوری — واگذار کن.</span>';
+      } else {
+        box.className = 'px-3.5 py-2.5 rounded-md bg-light-turquoise-container/60 dark:bg-dark-turquoise-container/40 text-light-on-turquoise-container dark:text-dark-on-turquoise-container flex items-center gap-2 font-label text-label-md';
+        box.innerHTML = '<span class="material-symbols-outlined text-[18px]">delete_sweep</span><span>جایگاه در ماتریس: غیرمهم و غیرفوری — حذف کن.</span>';
+      }
+    }
+    window.setImportance = (val) => {
+      isImportant = val;
+      document.getElementById('impHigh').className = val ? 'py-2.5 px-3 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md transition-colors' : 'py-2.5 px-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-colors';
+      document.getElementById('impLow').className = !val ? 'py-2.5 px-3 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md transition-colors' : 'py-2.5 px-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-colors';
+      updatePreview();
+    };
+    window.setUrgency = (val) => {
+      isUrgent = val;
+      document.getElementById('urgHigh').className = val ? 'py-2.5 px-3 rounded-md bg-light-error dark:bg-dark-error text-light-on-error dark:text-dark-on-error font-label text-label-md transition-colors' : 'py-2.5 px-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-colors';
+      document.getElementById('urgLow').className = !val ? 'py-2.5 px-3 rounded-md bg-light-error dark:bg-dark-error text-light-on-error dark:text-dark-on-error font-label text-label-md transition-colors' : 'py-2.5 px-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md transition-colors';
+      updatePreview();
+    };
+    window.selectCat = (btn) => {
+      document.querySelectorAll('.cat-btn').forEach(b => {
+        b.className = 'cat-btn px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md';
+      });
+      btn.className = 'cat-btn active-cat px-3.5 py-1.5 rounded-full bg-light-turquoise dark:bg-dark-turquoise text-light-on-turquoise dark:text-dark-on-turquoise font-label text-label-md';
+      selectedCategory = btn.textContent.trim();
+    };
+
+    document.getElementById('createTaskForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const title = document.getElementById('titleField').value.trim();
+      if (!title) return;
+      const description = document.getElementById('descField').value.trim();
+      const quadrant = isImportant && isUrgent ? 'q1' : isImportant ? 'q2' : isUrgent ? 'q3' : 'q4';
+      const day = Number(document.getElementById('jalaliDay').value) || 11;
+      const month = document.getElementById('jalaliMonth').value || 'دی';
+      const year = document.getElementById('jalaliYear').value || '۱۴۰۵';
+      const timeRaw = document.getElementById('timeField').value || '15:30';
+
+      let list = [];
+      try {
+        const raw = localStorage.getItem(TASKS_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        if (Array.isArray(parsed)) list = parsed;
+      } catch (err) {}
+
+      list.unshift({
+        id: 't-' + Date.now(),
+        title,
+        description,
+        quadrant,
+        priority: quadrant === 'q1' ? 'بالا' : quadrant === 'q2' ? 'متوسط' : 'عادی',
+        deadline: `${toFa(day)} ${month} ${year}`,
+        day,
+        time: toFa(timeRaw),
+        timeBlock: 'afternoon',
+        category: selectedCategory,
+        completed: false,
+        createdAt: Date.now()
+      });
+      try { localStorage.setItem(TASKS_KEY, JSON.stringify(list)); } catch (err) {}
+
+      document.getElementById('saveFeedback').hidden = false;
+      e.target.reset();
+    });
+  </script>
+
+
+</body></html>
