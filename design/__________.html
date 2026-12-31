@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تقویم شمسی — نظم‌یار</title>
+  <script>
+    try { if (localStorage.getItem('nezamyar_theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+  </script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="37a4f8ee37dece7a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#C1BEFF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#4B00A7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#661CD2',
+        'light-on-tertiary-container': '#D1B9FF',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2D',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF2',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FB',
+        'light-on-surface': '#111C2D',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#C7C4D7',
+        'light-inverse-surface': '#263143',
+        'light-inverse-on-surface': '#ECF1FF',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-navy': '#4958A9',
+        'light-on-navy': '#FFFFFF',
+        'light-navy-container': '#DEE0FF',
+        'light-on-navy-container': '#00105A',
+        'light-purple': '#7331DF',
+        'light-on-purple': '#FFFFFF',
+        'light-purple-container': '#EBDDFF',
+        'light-on-purple-container': '#250059',
+        'light-turquoise': '#006A61',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#73F8E7',
+        'light-on-turquoise-container': '#00201D',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#85F8C4',
+        'light-on-success-container': '#002114',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#C1BEFF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#D3BBFF',
+        'dark-on-tertiary': '#3F008D',
+        'dark-tertiary-container': '#661CD2',
+        'dark-on-tertiary-container': '#D1B9FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081425',
+        'dark-on-background': '#D8E3FB',
+        'dark-surface': '#081425',
+        'dark-surface-dim': '#081425',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1F',
+        'dark-surface-container-low': '#111C2D',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3548',
+        'dark-on-surface': '#D8E3FB',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#D8E3FB',
+        'dark-inverse-on-surface': '#263143',
+        'dark-inverse-primary': '#5148D7',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-navy': '#BAC3FF',
+        'dark-on-navy': '#162778',
+        'dark-navy-container': '#303F90',
+        'dark-on-navy-container': '#DEE0FF',
+        'dark-purple': '#D3BBFF',
+        'dark-on-purple': '#3F008D',
+        'dark-purple-container': '#5B00C5',
+        'dark-on-purple-container': '#EBDDFF',
+        'dark-turquoise': '#52DBCB',
+        'dark-on-turquoise': '#003732',
+        'dark-turquoise-container': '#005049',
+        'dark-on-turquoise-container': '#73F8E7',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-success': '#68DBA9',
+        'dark-on-success': '#003825',
+        'dark-success-container': '#005137',
+        'dark-on-success-container': '#85F8C4',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .sidebar-collapsed .nav-label, .sidebar-collapsed .brand-text, .sidebar-collapsed .profile-text, .sidebar-collapsed .theme-label { display: none; }
+    .sidebar-collapsed { width: 80px !important; }
+    .sidebar-collapsed .sidebar-top-row { justify-content: center; flex-direction: column; gap: 10px; }
+    .sidebar-collapsed nav a, .sidebar-collapsed #sidebarThemeBtn { justify-content: center; padding-left: 0; padding-right: 0; }
+    .sidebar-collapsed .profile-footer { justify-content: center; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-200">
+
+  <div class="min-h-screen flex bg-light-surface dark:bg-dark-surface">
+    <aside id="appSidebar" class="hidden lg:flex flex-col justify-between w-[264px] shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-l border-light-outline-variant/60 dark:border-dark-outline-variant/60 p-gutter-md transition-[width,background-color] duration-surface-enter ease-surface-enter">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="sidebar-top-row flex items-center justify-between gap-gutter-sm px-2 py-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container flex items-center justify-center shrink-0 shadow-sm">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2" fill="#FFFFFF"></rect><rect x="13" y="3" width="8" height="8" rx="2" fill="#52DBCB"></rect><rect x="3" y="13" width="8" height="8" rx="2" fill="#D3BBFF"></rect><rect x="13" y="13" width="8" height="8" rx="2" fill="#FFFFFF" fill-opacity="0.45"></rect></svg>
+            </div>
+            <div class="brand-text flex flex-col">
+              <span class="font-headline text-title-lg leading-tight text-light-on-surface dark:text-dark-on-surface">نظم‌یار</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">برنامه‌ریز هوشمند</span>
+            </div>
+          </a>
+          <button id="collapseSidebarBtn" type="button" aria-label="جمع کردن منو" class="w-8 h-8 rounded-md flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors"><span id="collapseIcon" class="material-symbols-outlined text-[20px]">menu_open</span></button>
+        </div>
+        <nav aria-label="منوی اصلی" class="flex flex-col gap-1.5">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors"><span class="material-symbols-outlined text-[21px]">dashboard</span><span class="nav-label">داشبورد</span></a>
+          <a href="../eisenhower-matrix/EisenhowerMatrix.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors"><span class="material-symbols-outlined text-[21px]">grid_view</span><span class="nav-label">ماتریس آیزنهاور</span></a>
+          <a href="../daily-planner/DailyPlanner.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors"><span class="material-symbols-outlined text-[21px]">view_timeline</span><span class="nav-label">برنامه روزانه</span></a>
+          <a href="../calendar/PersianCalendar.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-sm"><span class="material-symbols-outlined text-[21px]" style="font-variation-settings: &#39;FILL&#39; 1;">calendar_month</span><span class="nav-label">تقویم</span></a>
+          <a href="../ai-assistant/AriaAssistant.html" class="flex items-center justify-between gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-purple-container/45 dark:hover:bg-dark-purple-container/35 hover:text-light-purple dark:hover:text-dark-purple font-label text-label-lg transition-colors"><span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[21px] text-light-purple dark:text-dark-purple">auto_awesome</span><span class="nav-label">دستیار هوشمند آریا</span></span></a>
+          <a href="../habits/HabitsTracker.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors"><span class="material-symbols-outlined text-[21px]">check_circle</span><span class="nav-label">عادت‌ها</span></a>
+          <a href="../reports/ReportsAnalytics.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors"><span class="material-symbols-outlined text-[21px]">bar_chart</span><span class="nav-label">گزارش‌ها</span></a>
+          <a href="../settings/Settings.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors"><span class="material-symbols-outlined text-[21px]">settings</span><span class="nav-label">تنظیمات</span></a>
+        </nav>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <button id="sidebarThemeBtn" type="button" aria-label="تغییر حالت تاریک و روشن" class="flex items-center justify-between gap-gutter-sm px-3 py-2.5 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high border border-light-outline-variant/50 dark:border-dark-outline-variant/50 font-label text-label-md transition-colors active:scale-[0.98]">
+          <span class="flex items-center gap-gutter-sm">
+            <span id="sidebarThemeIcon" class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary">dark_mode</span>
+            <span id="sidebarThemeText" class="theme-label">حالت تاریک</span>
+          </span>
+        </button>
+        <div class="profile-footer pt-gutter-md border-t border-light-outline-variant/50 dark:border-dark-outline-variant/50 flex items-center gap-gutter-sm px-2">
+          <div class="w-10 h-10 rounded-full bg-light-navy-container dark:bg-dark-navy-container text-light-on-navy-container dark:text-dark-on-navy-container flex items-center justify-center font-headline text-title-md shrink-0">س‌ا</div>
+          <div class="profile-text flex flex-col min-w-0">
+            <span id="sidebarProfileName" class="font-label text-label-lg truncate text-light-on-surface dark:text-dark-on-surface">سارا احمدی</span>
+            <span id="sidebarProfileRole" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate">مدیر محصول</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 px-gutter-md lg:px-gutter-xl py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <button id="mobileMenuBtn" type="button" aria-label="باز کردن منو" class="lg:hidden w-10 h-10 rounded-md flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined">menu</span></button>
+          <div>
+            <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">تقویم شمسی</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">دی ۱۴۰۵ • مشاهده کارها و مهلت‌ها روی تقویم</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="flex rounded-md bg-light-surface-container dark:bg-dark-surface-container p-1">
+            <button id="btnMonthly" type="button" onclick="setCalView(&#39;month&#39;)" class="px-3 py-1 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-md shadow-sm transition-all">ماهانه</button>
+            <button id="btnWeekly" type="button" onclick="setCalView(&#39;week&#39;)" class="px-3 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all">هفتگی</button>
+          </div>
+          <button id="themeToggleBtn" type="button" aria-label="تغییر تم روشن و تاریک" class="w-10 h-10 rounded-md border border-light-outline-variant/60 dark:border-dark-outline-variant/60 flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors"><span id="themeIcon" class="material-symbols-outlined text-[20px]">dark_mode</span></button>
+          <button id="openTaskModalBtn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-sm hover:opacity-95 active:scale-[0.98] transition-all"><span class="material-symbols-outlined text-[20px]">add</span><span class="hidden sm:inline">افزودن کار</span></button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md lg:p-gutter-xl max-w-7xl w-full mx-auto grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg">
+        <!-- Calendar Grid -->
+        <section class="xl:col-span-8 p-gutter-lg rounded-lg bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-sm border border-light-outline-variant/60 dark:border-dark-outline-variant/50 shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between">
+            <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">دی ماه ۱۴۰۵</h2>
+            <span class="px-3 py-1 rounded-full bg-light-turquoise-container dark:bg-dark-turquoise-container text-light-on-turquoise-container dark:text-dark-on-turquoise-container font-label text-label-sm">امروز: ۱۱ دی</span>
+          </header>
+
+          <!-- Weekday Headers -->
+          <div class="grid grid-cols-7 gap-2 text-center font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant pb-2 border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+            <span>شنبه</span><span>یکشنبه</span><span>دوشنبه</span><span>سه‌شنبه</span><span>چهارشنبه</span><span>پنج‌شنبه</span><span>جمعه</span>
+          </div>
+
+          <!-- Monthly Grid -->
+          <div id="monthlyGrid" class="grid grid-cols-7 gap-2"></div>
+          <!-- Weekly View -->
+          <div id="weeklyGrid" hidden class="grid grid-cols-1 sm:grid-cols-7 gap-2"></div>
+        </section>
+
+        <!-- Upcoming Deadlines Sidebar -->
+        <section class="xl:col-span-4 p-gutter-lg rounded-lg bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-sm border border-light-outline-variant/60 dark:border-dark-outline-variant/50 shadow-sm flex flex-col gap-gutter-md h-fit">
+          <div class="flex items-center justify-between">
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">مهلت‌های پیش‌رو</h3>
+            <span class="font-label text-label-sm text-light-primary dark:text-dark-primary">دی ۱۴۰۵</span>
+          </div>
+          <div id="upcomingDeadlinesList" class="flex flex-col gap-gutter-sm"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Add Task Modal -->
+  <dialog id="taskModal" class="w-full max-w-md rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant shadow-xl p-gutter-lg backdrop:bg-light-scrim/50 dark:backdrop:bg-dark-scrim/70">
+    <form id="calTaskForm" method="dialog" class="flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">افزودن کار روی تقویم</h2>
+        <button type="button" onclick="document.getElementById(&#39;taskModal&#39;).close()" class="w-8 h-8 rounded-md flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[20px]">close</span></button>
+      </div>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">روز ماه (دی ۱۴۰۵)</span>
+          <select id="calDaySelect" class="px-3 py-2 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md"></select>
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">ساعت</span>
+          <input id="calTimeInput" type="text" value="۱۰:۰۰" placeholder="مثلاً ۱۰:۰۰" class="px-3 py-2 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md tabular-nums">
+        </label>
+      </div>
+      <label class="flex flex-col gap-1">
+        <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">عنوان کار</span>
+        <input id="calTitleInput" type="text" required placeholder="عنوان کار..." class="px-3 py-2 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">بخش ماتریس</span>
+        <select id="calQuadrantSelect" class="px-3 py-2 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+          <option value="q1">مهم و فوری (انجام بده)</option>
+          <option value="q2" selected>مهم و غیرفوری (برنامه‌ریزی کن)</option>
+          <option value="q3">غیرمهم و فوری (واگذار کن)</option>
+          <option value="q4">غیرمهم و غیرفوری (حذف کن)</option>
+        </select>
+      </label>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" onclick="document.getElementById(&#39;taskModal&#39;).close()" class="px-4 py-2 rounded-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high active:scale-[0.98] transition-all">انصراف</button>
+        <button type="submit" class="px-4 py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md shadow-sm active:scale-[0.98] transition-all">ذخیره</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="mobileNavDialog" class="m-0 mr-0 ml-auto min-h-screen w-72 bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-l border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg backdrop:bg-light-scrim/50 dark:backdrop:bg-dark-scrim/70">
+    <div class="flex items-center justify-between mb-gutter-lg">
+      <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">نظم‌یار</span>
+      <button id="closeMobileNavBtn" type="button" aria-label="بستن منو" class="w-9 h-9 rounded-md flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high"><span class="material-symbols-outlined">close</span></button>
+    </div>
+    <nav class="flex flex-col gap-1.5">
+      <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>داشبورد</span></a>
+      <a href="../eisenhower-matrix/EisenhowerMatrix.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>ماتریس آیزنهاور</span></a>
+      <a href="../daily-planner/DailyPlanner.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">view_timeline</span><span>برنامه روزانه</span></a>
+      <a href="../calendar/PersianCalendar.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>تقویم</span></a>
+      <a href="../ai-assistant/AriaAssistant.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-purple-container/45 dark:hover:bg-dark-purple-container/35 font-label text-label-lg"><span class="material-symbols-outlined text-[20px] text-light-purple dark:text-dark-purple">auto_awesome</span><span>دستیار هوشمند آریا</span></a>
+      <a href="../habits/HabitsTracker.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">check_circle</span><span>عادت‌ها</span></a>
+      <a href="../reports/ReportsAnalytics.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">bar_chart</span><span>گزارش‌ها</span></a>
+      <a href="../settings/Settings.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">settings</span><span>تنظیمات</span></a>
+      <button type="button" onclick="toggleTheme()" class="mt-3 flex items-center gap-gutter-sm px-3 py-2.5 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/50 dark:border-dark-outline-variant/50 font-label text-label-md"><span class="material-symbols-outlined text-[20px]">contrast</span><span>تغییر حالت تاریک و روشن</span></button>
+    </nav>
+  </dialog>
+
+  <script>
+    const TASKS_KEY = 'nezamyar_tasks';
+    const SIDEBAR_KEY = 'nezamyar_sidebar_collapsed';
+    const PROFILE_KEY = 'nezamyar_profile';
+
+    function toFa(n) { return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]); }
+
+    const sidebar = document.getElementById('appSidebar');
+    const collapseIcon = document.getElementById('collapseIcon');
+    function syncSidebarState(collapsed) {
+      if (!sidebar) return;
+      sidebar.classList.toggle('sidebar-collapsed', collapsed);
+      if (collapseIcon) collapseIcon.textContent = collapsed ? 'menu' : 'menu_open';
+    }
+    try { syncSidebarState(localStorage.getItem(SIDEBAR_KEY) === 'true'); } catch (e) {}
+    document.getElementById('collapseSidebarBtn')?.addEventListener('click', () => {
+      const next = !sidebar.classList.contains('sidebar-collapsed');
+      syncSidebarState(next);
+      try { localStorage.setItem(SIDEBAR_KEY, String(next)); } catch (e) {}
+    });
+
+    const mobileNavDialog = document.getElementById('mobileNavDialog');
+    document.getElementById('mobileMenuBtn')?.addEventListener('click', () => mobileNavDialog.showModal());
+    document.getElementById('closeMobileNavBtn')?.addEventListener('click', () => mobileNavDialog.close());
+
+    function syncThemeUI() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const icon = isDark ? 'light_mode' : 'dark_mode';
+      const themeIcon = document.getElementById('themeIcon');
+      const sidebarIcon = document.getElementById('sidebarThemeIcon');
+      const sidebarText = document.getElementById('sidebarThemeText');
+      if (themeIcon) themeIcon.textContent = icon;
+      if (sidebarIcon) sidebarIcon.textContent = icon;
+      if (sidebarText) sidebarText.textContent = isDark ? 'حالت روشن' : 'حالت تاریک';
+    }
+    window.toggleTheme = () => {
+      document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('nezamyar_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+      syncThemeUI();
+    };
+    syncThemeUI();
+    document.getElementById('themeToggleBtn')?.addEventListener('click', window.toggleTheme);
+    document.getElementById('sidebarThemeBtn')?.addEventListener('click', window.toggleTheme);
+
+    try {
+      const p = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');
+      if (p) {
+        if (p.name) document.getElementById('sidebarProfileName').textContent = p.name;
+        if (p.role) document.getElementById('sidebarProfileRole').textContent = p.role;
+      }
+    } catch (e) {}
+
+    function loadTasks() {
+      try {
+        const raw = localStorage.getItem(TASKS_KEY);
+        if (!raw) return [];
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) { return []; }
+    }
+    function saveTasks(list) {
+      try { localStorage.setItem(TASKS_KEY, JSON.stringify(list)); } catch (e) {}
+    }
+
+    const qPillStyles = {
+      q1: 'bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container',
+      q2: 'bg-light-purple-container dark:bg-dark-purple-container text-light-on-purple-container dark:text-dark-on-purple-container',
+      q3: 'bg-light-warning-container dark:bg-dark-warning-container text-light-on-warning-container dark:text-dark-on-warning-container',
+      q4: 'bg-light-turquoise-container dark:bg-dark-turquoise-container text-light-on-turquoise-container dark:text-dark-on-turquoise-container',
+    };
+
+    const daySelect = document.getElementById('calDaySelect');
+    for (let d = 1; d <= 30; d++) {
+      const opt = document.createElement('option');
+      opt.value = d;
+      opt.textContent = `${toFa(d)} دی ۱۴۰۵`;
+      if (d === 11) opt.selected = true;
+      daySelect.appendChild(opt);
+    }
+
+    function openAddForDay(d) {
+      daySelect.value = String(d || 11);
+      document.getElementById('taskModal').showModal();
+    }
+
+    function renderCalendar() {
+      const tasks = loadTasks();
+      const byDay = {};
+      tasks.forEach(t => {
+        const d = Number(t.day) || 11;
+        byDay[d] = byDay[d] || [];
+        byDay[d].push(t);
+      });
+
+      const mGrid = document.getElementById('monthlyGrid');
+      mGrid.innerHTML = '';
+      for (let d = 1; d <= 30; d++) {
+        const isToday = d === 11;
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        cell.onclick = () => openAddForDay(d);
+        cell.className = `min-h-[82px] p-2 rounded-md border text-right flex flex-col justify-between transition-all active:scale-[0.98] ${isToday ? 'bg-light-navy-container/45 dark:bg-dark-navy-container/35 border-light-primary dark:border-dark-primary' : 'bg-light-surface-container-low/50 dark:bg-dark-surface-container/60 border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high'}`;
+        const items = (byDay[d] || []).map(x => {
+          const style = qPillStyles[x.quadrant] || qPillStyles.q2;
+          return `<span class="hidden sm:block w-full truncate px-1.5 py-0.5 rounded-sm text-label-sm ${style} ${x.completed ? 'line-through opacity-60' : ''}">${x.title}</span><span class="sm:hidden w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary"></span>`;
+        }).join('');
+        cell.innerHTML = `<span class="font-label text-label-md tabular-nums ${isToday ? 'text-light-primary dark:text-dark-primary font-bold' : 'text-light-on-surface dark:text-dark-on-surface'}">${toFa(d)}</span><div class="flex sm:flex-col gap-1 w-full items-center sm:items-stretch">${items}</div>`;
+        mGrid.appendChild(cell);
+      }
+
+      const wGrid = document.getElementById('weeklyGrid');
+      wGrid.innerHTML = '';
+      for (let d = 6; d <= 12; d++) {
+        const isToday = d === 11;
+        const items = (byDay[d] || []).map(x => {
+          const style = qPillStyles[x.quadrant] || qPillStyles.q2;
+          return `<div class="p-2 rounded-sm text-label-sm ${style} ${x.completed ? 'line-through opacity-60' : ''}">${x.title}</div>`;
+        }).join('') || '<span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">آزاد</span>';
+        const col = document.createElement('div');
+        col.className = `p-3 rounded-md border min-h-[160px] flex flex-col gap-2 ${isToday ? 'border-light-primary dark:border-dark-primary bg-light-navy-container/30 dark:bg-dark-navy-container/25' : 'border-light-outline-variant/40 dark:border-dark-outline-variant/40 bg-light-surface-container-low/50 dark:bg-dark-surface-container/60'}`;
+        col.innerHTML = `<span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">${toFa(d)} دی</span>${items}`;
+        wGrid.appendChild(col);
+      }
+
+      const upcomingEl = document.getElementById('upcomingDeadlinesList');
+      const pending = tasks.filter(t => !t.completed).slice(0, 6);
+      if (pending.length === 0) {
+        upcomingEl.innerHTML = `
+          <div class="py-8 px-4 rounded-md border border-dashed border-light-outline-variant/70 dark:border-dark-outline-variant/60 bg-light-surface-container-low/40 dark:bg-dark-surface-container/30 flex flex-col items-center text-center gap-2.5">
+            <span class="material-symbols-outlined text-[28px] text-light-primary dark:text-dark-primary">event_available</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">هنوز مهلتی روی تقویم ثبت نشده است.</p>
+            <button type="button" onclick="openAddForDay(11)" class="px-3.5 py-1.5 rounded-md bg-light-primary/10 dark:bg-dark-primary/15 text-light-primary dark:text-dark-primary font-label text-label-md hover:opacity-85 active:scale-[0.98] transition-all">افزودن اولین کار</button>
+          </div>
+        `;
+      } else {
+        upcomingEl.innerHTML = pending.map(t => {
+          const borderCls = t.quadrant === 'q1' ? 'bg-light-error-container/45 dark:bg-dark-error-container/30 border-light-error/30' : 'bg-light-purple-container/40 dark:bg-dark-purple-container/25 border-light-purple/30';
+          const labelCls = t.quadrant === 'q1' ? 'text-light-error dark:text-dark-error' : 'text-light-purple dark:text-dark-purple';
+          return `
+            <div class="p-3 rounded-md ${borderCls} border flex flex-col gap-1">
+              <span class="font-label text-label-sm ${labelCls} tabular-nums">${t.deadline || `${toFa(t.day || 11)} دی`} • ${t.time || '۱۰:۰۰'}</span>
+              <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">${t.title}</p>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    window.setCalView = (view) => {
+      const isMonth = view === 'month';
+      document.getElementById('monthlyGrid').hidden = !isMonth;
+      document.getElementById('weeklyGrid').hidden = isMonth;
+      document.getElementById('btnMonthly').className = isMonth ? 'px-3 py-1 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-md shadow-sm transition-all' : 'px-3 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all';
+      document.getElementById('btnWeekly').className = !isMonth ? 'px-3 py-1 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-md shadow-sm transition-all' : 'px-3 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all';
+    };
+
+    document.getElementById('openTaskModalBtn').addEventListener('click', () => openAddForDay(11));
+    document.getElementById('calTaskForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const title = document.getElementById('calTitleInput').value.trim();
+      if (!title) return;
+      const day = Number(daySelect.value) || 11;
+      const time = document.getElementById('calTimeInput').value.trim() || '۱۰:۰۰';
+      const quadrant = document.getElementById('calQuadrantSelect').value || 'q2';
+      const tasks = loadTasks();
+      tasks.unshift({
+        id: 't-' + Date.now(),
+        title,
+        description: '',
+        quadrant,
+        priority: quadrant === 'q1' ? 'بالا' : quadrant === 'q2' ? 'متوسط' : 'عادی',
+        deadline: `${toFa(day)} دی ۱۴۰۵`,
+        day,
+        time,
+        timeBlock: 'morning',
+        category: 'تقویم',
+        completed: false,
+        createdAt: Date.now()
+      });
+      saveTasks(tasks);
+      document.getElementById('taskModal').close();
+      e.target.reset();
+      renderCalendar();
+    });
+
+    renderCalendar();
+  </script>
+
+
+</body></html>
